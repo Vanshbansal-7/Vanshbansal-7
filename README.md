@@ -6,7 +6,7 @@
 
 B.Tech CSE student at **Galgotias University** building **full-stack web applications** and **native iOS (SwiftUI)** apps.
 
-- **Portfolio:** [the-backstory-portfolio.vercel.app](https://the-backstory-portfolio.vercel.app)
+- **Portfolio:** [vansh-bansal.vercel.app](https://vansh-bansal.vercel.app)
 - **Currently building:** [vansh-os](https://github.com/Vanshbansal-7/vansh-os) & [Chromapedia](https://github.com/Vanshbansal-7/Chromapedia)
 - **Focus areas:** Full-Stack Web Engineering (`Next.js`, `TypeScript`, `Supabase`), iOS Development (`SwiftUI`, `AVFoundation`), AI Integrations (`Gemini AI`)
 
@@ -32,7 +32,7 @@ B.Tech CSE student at **Galgotias University** building **full-stack web applica
 | [**Chromapedia**](https://github.com/Vanshbansal-7/Chromapedia) | Swift, SwiftUI, AVFoundation | Native iOS color encyclopedia — explore 300+ named colors, blend with spectral mixing, and identify real-world colors via live camera. | — |
 | [**student-management-system-sql**](https://github.com/Vanshbansal-7/student-management-system-sql) | Node.js, Express 5, SQLite, Vanilla JS | Full-stack CRUD Student Management System with REST API endpoints and responsive dashboard UI. | — |
 | [**KrishiMitra**](https://github.com/Vanshbansal-7/KrishiMitra) | HTML, CSS, JS, Chart.js, Firebase RTDB | Smart agriculture monitoring dashboard with live Firebase Realtime Database integration. | [Live](https://krishi-mitra-beige.vercel.app) |
-| **Personal Portfolio** *(Private source)* | HTML5, CSS3, JavaScript, Vercel | Editorial personal portfolio website showcasing my journey, selected projects, and creative archive. | [Live](https://the-backstory-portfolio.vercel.app) |
+| **Personal Portfolio** *(Private source)* | HTML5, CSS3, JavaScript, Vercel | Editorial personal portfolio website showcasing my journey, selected projects, and creative archive. | [Live](https://vansh-bansal.vercel.app) |
 
 ---
 
@@ -44,7 +44,7 @@ B.Tech CSE student at **Galgotias University** building **full-stack web applica
 
 ## Connect with Me
 
-- **Portfolio:** [the-backstory-portfolio.vercel.app](https://the-backstory-portfolio.vercel.app)
+- **Portfolio:** [vansh-bansal.vercel.app](https://vansh-bansal.vercel.app)
 - **LinkedIn:** [linkedin.com/in/vansh-bansal0210](https://www.linkedin.com/in/vansh-bansal0210)
 - **GitHub:** [github.com/Vanshbansal-7](https://github.com/Vanshbansal-7)
 - **Email:** `vanshbansal0210@gmail.com`
